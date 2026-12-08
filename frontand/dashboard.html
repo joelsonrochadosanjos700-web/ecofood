@@ -1,0 +1,501 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoFood | Ceti Elon Machado Moita</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+    <script src="js/dashboard.js" defer></script>
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- MENU LATERAL -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span>♻</span>
+            <h2>EcoFood</h2>
+        </div>
+
+        <p class="menu-label">MENU PRINCIPAL</p>
+
+        <nav>
+            <a href="#inicio" class="menu-link ativo">📊 Dashboard</a>
+            <a href="#cardapio" class="menu-link">🍽 Cardápio semanal</a>
+            <a href="#conscientizacao" class="menu-link">🌱 Conscientização</a>
+            <a href="#reciclagem" class="menu-link">♻ Reciclagem</a>
+            <a href="#meus-dados" class="menu-link">⚖ Meu desperdício</a>
+            <a href="#escola" class="menu-link">🏫 Dados da escola</a>
+        </nav>
+
+        <div class="menu-bottom">
+            <a href="telainicial.html">↩ Voltar ao início</a>
+        </div>
+
+    </aside>
+
+
+    <!-- CONTEÚDO -->
+
+    <main class="main-content" id="inicio">
+
+        <!-- CABEÇALHO -->
+
+        <header class="header">
+
+            <div>
+                <h1>Ceti Elon Machado Moita 🌱</h1>
+                <p>Juntos podemos combater o desperdício de alimentos!</p>
+            </div>
+
+            <div class="profile">
+                <div class="profile-icon">👤</div>
+                <div>
+                    <strong id="nomeUsuario">Aluno</strong>
+                    <small>Comunidade escolar</small>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- BOAS VINDAS -->
+
+        <section class="welcome">
+
+            <div>
+                <span class="welcome-tag">NOSSA MISSÃO</span>
+
+                <h2>Alimentar o futuro, preservar o planeta!</h2>
+
+                <p>
+                    Acompanhe seus hábitos, reduza o desperdício
+                    e ajude a construir uma escola mais sustentável.
+                </p>
+
+                <a href="#meus-dados" class="welcome-button">
+                    Registrar meus alimentos
+                </a>
+            </div>
+
+            <div class="welcome-icon">🌎</div>
+
+        </section>
+
+
+        <!-- INDICADORES -->
+
+        <section class="section">
+
+            <div class="section-title">
+                <div>
+                    <h2>Resumo dos resultados</h2>
+                    <p>Veja os resultados dos registros nesta escola.</p>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+
+                <article class="stat-card">
+                    <div class="stat-icon green">🥗</div>
+                    <p>Alimentos registrados</p>
+                    <h3 id="totalRegistros">0</h3>
+                    <small>Registros realizados</small>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon red">🗑</div>
+                    <p>Total desperdiçado</p>
+                    <h3><span id="totalDesperdicio">0,00</span> kg</h3>
+                    <small>Quantidade registrada</small>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon blue">♻</div>
+                    <p>Total reciclado</p>
+                    <h3><span id="totalReciclado">0,00</span> kg</h3>
+                    <small>Destinado à compostagem</small>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon yellow">🌱</div>
+                    <p>Taxa de reciclagem</p>
+                    <h3><span id="taxaReciclagem">0</span>%</h3>
+                    <small>Sobre o total registrado</small>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CARDÁPIO DA SEMANA -->
+
+        <section class="section panel" id="cardapio">
+
+            <div class="section-title">
+                <div>
+                    <h2>🍽 Cardápio da semana</h2>
+                    <p>Planejamento de refeições da nossa escola.</p>
+                </div>
+
+                <span class="tag">SEGUNDA A SEXTA</span>
+            </div>
+
+            <div class="menu-grid">
+
+                <article class="day-card">
+                    <span class="day">SEGUNDA-FEIRA</span>
+                    <div class="food-icon">🍚</div>
+                    <h3>Arroz e feijão</h3>
+                    <p>Frango cozido e salada de legumes.</p>
+                    <span class="food-extra">🍌 Fruta: Banana</span>
+                </article>
+
+                <article class="day-card">
+                    <span class="day">TERÇA-FEIRA</span>
+                    <div class="food-icon">🍝</div>
+                    <h3>Macarronada</h3>
+                    <p>Carne moída e salada verde.</p>
+                    <span class="food-extra">🍎 Fruta: Maçã</span>
+                </article>
+
+                <article class="day-card">
+                    <span class="day">QUARTA-FEIRA</span>
+                    <div class="food-icon">🥔</div>
+                    <h3>Purê de batata</h3>
+                    <p>Arroz, feijão e carne ensopada.</p>
+                    <span class="food-extra">🍊 Fruta: Laranja</span>
+                </article>
+
+                <article class="day-card">
+                    <span class="day">QUINTA-FEIRA</span>
+                    <div class="food-icon">🍲</div>
+                    <h3>Sopa nutritiva</h3>
+                    <p>Legumes, frango e macarrão.</p>
+                    <span class="food-extra">🍉 Fruta: Melancia</span>
+                </article>
+
+                <article class="day-card">
+                    <span class="day">SEXTA-FEIRA</span>
+                    <div class="food-icon">🥘</div>
+                    <h3>Arroz colorido</h3>
+                    <p>Feijão, ovos e salada de verduras.</p>
+                    <span class="food-extra">🥭 Fruta: Manga</span>
+                </article>
+
+            </div>
+
+            <p class="menu-observation">
+                * Cardápio ilustrativo. Deve ser adaptado pela nutricionista
+                responsável às refeições e necessidades da escola.
+            </p>
+
+        </section>
+
+
+        <!-- CONSCIENTIZAÇÃO -->
+
+        <section class="section panel" id="conscientizacao">
+
+            <div class="section-title">
+                <div>
+                    <h2>🌍 Como conscientizar a escola?</h2>
+                    <p>Pequenas atitudes podem transformar o mundo.</p>
+                </div>
+            </div>
+
+            <div class="tips-grid">
+
+                <article class="tip-card">
+                    <span>🍽️</span>
+                    <h3>Coloque no prato somente o necessário</h3>
+                    <p>
+                        Sirva pequenas porções e repita se ainda estiver
+                        com fome. Evite deixar comida no prato.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <span>🛒</span>
+                    <h3>Planeje suas compras</h3>
+                    <p>
+                        Faça uma lista de compras e compre apenas
+                        o que realmente será utilizado.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <span>🥕</span>
+                    <h3>Aproveite os alimentos</h3>
+                    <p>
+                        Utilize partes comestíveis de frutas e verduras
+                        em receitas adequadas.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <span>🤝</span>
+                    <h3>Compartilhe e doe</h3>
+                    <p>
+                        Compartilhe alimentos próprios para consumo
+                        com quem precisa, seguindo as regras de segurança.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECICLAGEM -->
+
+        <section class="section panel" id="reciclagem">
+
+            <div class="section-title">
+                <div>
+                    <h2>♻ Como reciclar os restos de alimentos?</h2>
+                    <p>Aprenda a transformar resíduos orgânicos em recursos.</p>
+                </div>
+            </div>
+
+            <div class="recycle-content">
+
+                <div class="recycle-step">
+                    <span>1</span>
+                    <div>
+                        <h3>Separe os resíduos orgânicos</h3>
+                        <p>
+                            Separe cascas de frutas, verduras,
+                            legumes e restos vegetais adequados.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="recycle-step">
+                    <span>2</span>
+                    <div>
+                        <h3>Prepare a composteira</h3>
+                        <p>
+                            Coloque os resíduos em uma composteira
+                            apropriada, alternando com materiais secos.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="recycle-step">
+                    <span>3</span>
+                    <div>
+                        <h3>Acompanhe a decomposição</h3>
+                        <p>
+                            Controle a umidade e a ventilação
+                            conforme o tipo de composteira.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="recycle-step">
+                    <span>4</span>
+                    <div>
+                        <h3>Utilize o adubo</h3>
+                        <p>
+                            Após a compostagem estar concluída,
+                            utilize o composto nas plantas e hortas escolares.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="recycle-warning">
+                💡 Atenção: nem todo resíduo orgânico deve ser colocado
+                em qualquer composteira. Carnes, laticínios e alimentos
+                gordurosos exigem sistemas específicos.
+            </div>
+
+        </section>
+
+
+        <!-- MEUS DADOS -->
+
+        <section class="section panel" id="meus-dados">
+
+            <div class="section-title">
+                <div>
+                    <h2>⚖ Meu desperdício e minha reciclagem</h2>
+                    <p>Registre quanto você desperdiçou e quanto destinou à compostagem.</p>
+                </div>
+            </div>
+
+            <form id="formRegistro">
+
+                <div class="form-grid">
+
+                    <div class="field">
+                        <label for="nomeAluno">Nome do aluno</label>
+                        <input
+                            type="text"
+                            id="nomeAluno"
+                            placeholder="Digite seu nome"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="dataRegistro">Data do registro</label>
+                        <input
+                            type="date"
+                            id="dataRegistro"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="desperdicado">Comida desperdiçada (kg)</label>
+                        <input
+                            type="number"
+                            id="desperdicado"
+                            min="0"
+                            max="1000"
+                            step="0.01"
+                            placeholder="Ex: 0.30"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="reciclado">Comida para compostagem (kg)</label>
+                        <input
+                            type="number"
+                            id="reciclado"
+                            min="0"
+                            max="1000"
+                            step="0.01"
+                            placeholder="Ex: 0.20"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    + Registrar meus dados
+                </button>
+
+                <p id="mensagem" role="status"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- RESULTADO PESSOAL -->
+
+        <section class="section result-grid">
+
+            <article class="result-card">
+                <span>🗑</span>
+                <p>Meu desperdício acumulado</p>
+                <h2 id="meuDesperdicio">0,00 kg</h2>
+            </article>
+
+            <article class="result-card">
+                <span>♻</span>
+                <p>Minha reciclagem acumulada</p>
+                <h2 id="minhaReciclagem">0,00 kg</h2>
+            </article>
+
+        </section>
+
+
+        <!-- DADOS DA ESCOLA -->
+
+        <section class="section panel" id="escola">
+
+            <div class="section-title">
+                <div>
+                    <h2>🏫 Resultado da escola</h2>
+                    <p>Comparação dos registros de desperdício e reciclagem.</p>
+                </div>
+            </div>
+
+            <div class="school-chart">
+
+                <div class="chart-row">
+                    <div class="chart-label">
+                        <span>Alimentos desperdiçados</span>
+                        <strong id="textoDesperdicio">0 kg</strong>
+                    </div>
+
+                    <div class="bar-background">
+                        <div class="bar waste-bar" id="barraDesperdicio"></div>
+                    </div>
+                </div>
+
+                <div class="chart-row">
+                    <div class="chart-label">
+                        <span>Alimentos reciclados</span>
+                        <strong id="textoReciclado">0 kg</strong>
+                    </div>
+
+                    <div class="bar-background">
+                        <div class="bar recycle-bar" id="barraReciclado"></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="school-message" id="mensagemEscola">
+                🌱 Comece registrando seus dados para acompanhar
+                o impacto da comunidade escolar!
+            </div>
+
+            <h3 class="history-title">Últimos registros</h3>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Aluno</th>
+                            <th>Data</th>
+                            <th>Desperdiçado</th>
+                            <th>Reciclado</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabelaRegistros">
+                        <tr>
+                            <td colspan="4" class="empty">
+                                Nenhum registro realizado.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- RODAPÉ -->
+
+        <footer>
+            <p>© 2026 EcoFood | Desperdício de Alimentos no Ambiente Escolar</p>
+            <strong>🌱 Juntos por uma escola sustentável!</strong>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

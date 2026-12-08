@@ -1,0 +1,196 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #078b32;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 40px 0;
+}
+
+/* LADO DA APRESENTAÇÃO */
+
+.apresentacao {
+    flex: 1;
+    color: white;
+}
+
+.apresentacao h1 {
+    font-size: 48px;
+    margin-bottom: 25px;
+}
+
+.apresentacao p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.beneficios {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.beneficios div {
+    flex: 1;
+    text-align: center;
+    padding: 15px 5px;
+    border-right: 1px solid white;
+}
+
+.beneficios div:last-child {
+    border-right: none;
+}
+
+.beneficios span {
+    font-size: 35px;
+}
+
+.beneficios h3 {
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+/* CARTÃO DE LOGIN */
+
+.login {
+    background-color: white;
+    width: 430px;
+    padding: 35px;
+    border: 4px solid #0756b5;
+    border-radius: 25px;
+    text-align: center;
+    color: #0756b5;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.icone {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.login h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.login > p {
+    margin-bottom: 25px;
+    color: #555;
+}
+
+/* CAMPOS */
+
+.login input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 2px solid #8bbdf0;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+.login input:focus {
+    border-color: #0756b5;
+}
+
+.senha-container {
+    display: flex;
+    gap: 5px;
+}
+
+.senha-container input {
+    flex: 1;
+    min-width: 0;
+}
+
+.senha-container button {
+    height: 47px;
+    padding: 0 10px;
+    background: #e5f1ff;
+    color: #0756b5;
+    border: 1px solid #8bbdf0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* BOTÃO ENTRAR */
+
+.btn-entrar {
+    width: 100%;
+    padding: 15px;
+    background-color: #0756b5;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-entrar:hover {
+    background-color: #003f8c;
+}
+
+#mensagem {
+    margin-top: 12px;
+    font-weight: bold;
+    color: #078b32;
+}
+
+.rodape {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    font-weight: bold;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .apresentacao {
+        text-align: center;
+    }
+
+    .apresentacao h1 {
+        font-size: 35px;
+    }
+
+    .login {
+        width: 100%;
+        max-width: 430px;
+    }
+}
+
+@media (max-width: 450px) {
+    .beneficios {
+        flex-direction: column;
+    }
+
+    .beneficios div {
+        border-right: none;
+        border-bottom: 1px solid white;
+    }
+}
